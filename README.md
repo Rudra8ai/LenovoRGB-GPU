@@ -6,11 +6,11 @@
 
 **Turn the 4-zone RGB keyboard on Lenovo LOQ and Legion laptops into a live display — on Linux and Windows.**
 
-[![CI](https://github.com/Shushant17711/LenovoRGB/actions/workflows/ci.yml/badge.svg)](https://github.com/Shushant17711/LenovoRGB/actions/workflows/ci.yml)
+> Based on [LenovoRGB](https://github.com/Shushant17711/LenovoRGB) by Shushant Kumar Choudhary. This version adds a GPU Monitor mode.
+
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-3776AB.svg?logo=python&logoColor=white)](https://www.python.org/)
 [![Linux | Windows](https://img.shields.io/badge/platform-Linux%20%7C%20Windows-2dd4bf.svg)](#install)
-[![Release](https://img.shields.io/github/v/release/Shushant17711/LenovoRGB?display_name=tag&color=8b5cf6)](https://github.com/Shushant17711/LenovoRGB/releases)
 
 <a href="docs/screenshot.png"><img src="docs/screenshot.png" width="900" alt="Lenovo RGB desktop app with a grid of lighting modes and a live four-zone preview"></a>
 
@@ -34,8 +34,8 @@ Lenovo RGB talks directly to the keyboard's vendor HID interface, so you do not 
 ### Linux
 
 ```bash
-git clone https://github.com/Shushant17711/LenovoRGB.git
-cd LenovoRGB
+git clone https://github.com/Rudra8ai/LenovoRGB-GPU.git
+cd LenovoRGB-GPU
 ./install.sh
 ```
 
@@ -94,17 +94,11 @@ sudo udevadm control --reload-rules && sudo udevadm trigger --subsystem-match=hi
 
 ### Windows
 
-**Option A — prebuilt executable**
-
-Download `LenovoRGB.exe` from [Releases](https://github.com/Shushant17711/LenovoRGB/releases), put it somewhere permanent, and run it. Open **Settings → Launch at login** to start it with Windows.
-
-The executable is unsigned, so SmartScreen may show "Windows protected your PC". Choose **More info → Run anyway**.
-
-**Option B — install from source**
+The original project's prebuilt `.exe` does not include GPU Monitor, so install from source.
 
 ```powershell
-git clone https://github.com/Shushant17711/LenovoRGB.git
-cd LenovoRGB
+git clone https://github.com/Rudra8ai/LenovoRGB-GPU.git
+cd LenovoRGB-GPU
 .\install.bat
 ```
 
@@ -327,6 +321,9 @@ Windows:
 ```
 
 ## Credits
+
+- **Original project:** [LenovoRGB](https://github.com/Shushant17711/LenovoRGB) by Shushant Kumar Choudhary ([@Shushant17711](https://github.com/Shushant17711)), MIT licensed. Most of this code comes from that project.
+- **GPU Monitor mode:** added by [@Rudra8ai](https://github.com/Rudra8ai) with help from Claude, Anthropic's AI assistant.
 
 The HID protocol and the original effect ideas come from the earlier Windows-only LenovoRGB project. This version is an independent rewrite: new device layer, Linux support, mode registry, UI, installers, and tests.
 
