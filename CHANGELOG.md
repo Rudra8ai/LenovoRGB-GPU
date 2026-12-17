@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+### Added
+
+- **GPU Monitor** mode (`gpu`) for NVIDIA GPUs: load, memory activity, VRAM and temperature, one per zone. Needs `nvidia-smi`, which ships with the driver.
+
 ## 2.0.0 — 2026-10-21
 
 A ground-up rewrite of the Windows-only script into a cross-platform app.

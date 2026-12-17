@@ -270,6 +270,7 @@ _EXPECTED_ENVIRONMENT_ERRORS = {
     "AudioUnavailable",
     "ScreenUnavailable",
     "InputUnavailable",
+    "GpuUnavailable",
     "DeviceNotFound",
     "PermissionDenied",
 }
@@ -277,7 +278,12 @@ _EXPECTED_ENVIRONMENT_ERRORS = {
 
 def _friendly_error(exc: Exception) -> str:
     name = type(exc).__name__
-    if name in {"AudioUnavailable", "ScreenUnavailable", "InputUnavailable"}:
+    if name in {
+        "AudioUnavailable",
+        "ScreenUnavailable",
+        "InputUnavailable",
+        "GpuUnavailable",
+    }:
         return str(exc)
     if isinstance(exc, ImportError):
         return f"A required package is missing: {exc}"

@@ -22,7 +22,7 @@
 
 Lenovo RGB talks directly to the keyboard's vendor HID interface, so you do not need Lenovo Vantage, Legion Space, iCUE, or a Windows driver. It started as a Windows-only script and has been rewritten as a small cross-platform app with a proper installer, a tray icon, a mode plugin system, and tests.
 
-- **20 lighting modes** — reactive typing, ripple, audio visualizer, CPU monitor, screen ambilight, Pomodoro, aurora, fire, plasma, matrix, lightning storm, and more.
+- **21 lighting modes** — reactive typing, ripple, audio visualizer, CPU and GPU monitors, screen ambilight, Pomodoro, aurora, fire, plasma, matrix, lightning storm, and more.
 - **One-command install** — Linux installer sets up the venv, udev rule, menu entry, CLI command, and login autostart. Windows installer creates a Start Menu shortcut and login entry.
 - **Same app on both platforms** — `hidraw` on Linux, `hidapi` on Windows. The Linux build detects the RGB collection correctly instead of relying on the Windows-only HID path.
 - **Live UI** — dark card-based interface, four-zone preview mirroring the real LEDs, brightness slider, tray menu, and global mode-cycle hotkey.
@@ -163,6 +163,7 @@ python -m lenovorgb --mode fire
 | `ripple` | Ripple | Reactive | Keypresses send coloured rings across all four zones. |
 | `audio` | Audio Visualizer | System | Bass, mids, treble and overall volume drive the zones. |
 | `cpu` | CPU Monitor | System | Each zone shows the load of a CPU core group, blue → red. |
+| `gpu` | GPU Monitor | System | NVIDIA only. Left to right: GPU load, memory activity, VRAM used, temperature (40–90 °C), blue → red. |
 | `screen` | Screen Ambilight | System | Mirrors the colours of your display. |
 | `pomodoro` | Pomodoro | System | Green focus timer; blue short break, purple long break. |
 | `breathing` | Breathing | Ambient | Slow Lenovo-blue pulse. |

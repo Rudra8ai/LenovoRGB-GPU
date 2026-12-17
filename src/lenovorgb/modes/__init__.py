@@ -8,6 +8,7 @@ from .ambient import Aurora, Breathing, Dna, Fire, Heartbeat, Meteor, Plasma, Ra
 from .audio import AudioVisualizer
 from .base import CATEGORIES, Mode, ModeContext
 from .effects import Disco, Glitch, Matrix, Storm
+from .gpu import GpuMonitor
 from .pomodoro import Pomodoro
 from .reactive import Ripple, TypeLighting
 from .screen import ScreenAmbilight
@@ -22,6 +23,7 @@ MODES: List[Type[Mode]] = [
     Ripple,
     AudioVisualizer,
     CpuMonitor,
+    GpuMonitor,
     ScreenAmbilight,
     Pomodoro,
     Breathing,
